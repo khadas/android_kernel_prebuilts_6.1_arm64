@@ -45,6 +45,7 @@ alias usb:v13B1p0041d*dc*dsc*dp*ic*isc*ip*in* r8152
 alias usb:v0955p09FFd*dc*dsc*dp*ic*isc*ip*in* r8152
 alias usb:v2357p0601d*dc*dsc*dp*ic*isc*ip*in* r8152
 alias usb:v2001pB301d*dc*dsc*dp*ic*isc*ip*in* r8152
+alias usb:v413CpB097d*dc*dsc*dp*ic*isc*ip*in* r8152
 alias usb:v0B05p1976d*dc*dsc*dp*ic*isc*ip*in* r8152
 alias usb:v077Bp2226d*dc*dsc*dp*ic*isc*ip*in* asix
 alias usb:v0846p1040d*dc*dsc*dp*ic*isc*ip*in* asix
@@ -1181,6 +1182,7 @@ alias usb:v09FBp602Dd*dc*dsc*dp*ic*isc*ip*in02* ftdi_sio
 alias usb:v09FBp602Ed*dc*dsc*dp*ic*isc*ip*in01* ftdi_sio
 alias usb:v09FBp602Ed*dc*dsc*dp*ic*isc*ip*in02* ftdi_sio
 alias usb:v09FBp602Ed*dc*dsc*dp*ic*isc*ip*in03* ftdi_sio
+alias usb:v0403pF458d*dc*dsc*dp*ic*isc*ip*in* ftdi_sio
 alias tty-ldisc-15 hci_uart
 alias of:N*T*Cti,cc2560 hci_uart
 alias of:N*T*Cti,cc2560C* hci_uart
